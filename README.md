@@ -1,4 +1,4 @@
-# CPZ-SIM-FOUNDATION
+# CPZ SIM Foundation
 
 ![Java](https://img.shields.io/badge/Java-26+-orange)
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
