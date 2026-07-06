@@ -1,8 +1,15 @@
-# cpz-sim-foundation
+# CPZ-SIM-FOUNDATION
+
+![Java](https://img.shields.io/badge/Java-26+-orange)
+![Status](https://img.shields.io/badge/status-active-brightgreen)
+![License](https://img.shields.io/badge/license-Apache--2.0-lightgrey)
+[![GitHub](https://img.shields.io/badge/GitHub-cdpoloz-181717?logo=github)](https://github.com/cdpoloz)
 
 `cpz-sim-foundation` is a Java 26 Maven library intended to provide a small common core for industrial simulation engines.
 
 It exists to centralize time progression, tick representation, execution ordering, and minimal simulation contracts so that domain-specific simulators can build on a shared base instead of duplicating infrastructure.
+
+---
 
 ## What Problem It Solves
 
@@ -20,6 +27,8 @@ Simulation projects usually need the same low-level mechanics:
 - future biomethane simulation cores
 - other industrial simulators
 
+---
+
 ## What It Is Not
 
 This project is intentionally narrow in scope.
@@ -32,6 +41,8 @@ It is not:
 - an event bus, metrics platform, validation framework, or state persistence layer in its current alpha state
 
 Specific domain behavior must live in downstream projects that consume this library.
+
+---
 
 ## Current Status: `0.1.0-alpha.1`
 
@@ -54,6 +65,8 @@ Important note:
 - Only `engine` and `time` are implemented in this alpha.
 - Other API areas mentioned in project planning should be treated as future work, not as functional features in this release.
 
+---
+
 ## Design Principles
 
 - Pure Java
@@ -65,10 +78,14 @@ Important note:
 - Foundation coordinates time, ticks, execution, and common contracts
 - Avoid premature abstraction
 
+---
+
 ## Requirements
 
 - Java 26
 - Maven
+
+---
 
 ## Coordinates
 
@@ -77,6 +94,8 @@ Important note:
 <artifactId>cpz-sim-foundation</artifactId>
 <version>0.1.0-alpha.1</version>
 ```
+
+---
 
 ## Local Build
 
@@ -92,6 +111,8 @@ Install the artifact into the local Maven repository:
 mvn clean install
 ```
 
+---
+
 ## Consume From Another Maven Project
 
 After installing locally, add the dependency to the consuming project:
@@ -103,6 +124,8 @@ After installing locally, add the dependency to the consuming project:
     <version>0.1.0-alpha.1</version>
 </dependency>
 ```
+
+---
 
 ## Minimal Usage Example
 
@@ -147,12 +170,16 @@ Behavior to expect from the current engine:
 - All systems receive the same `SimulationTick` object during one `step()`.
 - `reset()` resets the clock first and then resets registered systems in registration order.
 
+---
+
 ## Documentation
 
 - [Architecture](docs/architecture.md)
 - [Engine](docs/engine.md)
 - [Time](docs/time.md)
 - [Placeholders and planned areas](docs/placeholders.md)
+
+---
 
 ## Roadmap
 
@@ -163,6 +190,7 @@ Short-term direction for the project:
 - define future API areas only when real use cases justify them
 - expand documentation before broadening the public surface
 
+---
 
 ## License
 
