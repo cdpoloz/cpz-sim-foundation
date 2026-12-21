@@ -8,6 +8,33 @@
     <artifactId>cpz-sim-foundation</artifactId>
     <version>0.1.0-alpha.1</version>
 
+    <name>cpz-sim-foundation</name>
+    <description>Core Java contracts for simulation clocks, ticks and execution order.</description>
+    <url>https://github.com/cdpoloz/cpz-sim-foundation</url>
+
+    <licenses>
+        <license>
+            <name>Apache License, Version 2.0</name>
+            <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
+    <developers>
+        <developer>
+            <id>cdpoloz</id>
+            <name>Carlos Polo Zamora</name>
+            <url>https://github.com/cdpoloz</url>
+        </developer>
+    </developers>
+
+    <scm>
+        <connection>scm:git:https://github.com/cdpoloz/cpz-sim-foundation.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com/cdpoloz/cpz-sim-foundation.git</developerConnection>
+        <url>https://github.com/cdpoloz/cpz-sim-foundation</url>
+        <tag>HEAD</tag>
+    </scm>
+
     <properties>
         <maven.compiler.release>26</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -24,6 +51,21 @@
     </dependencies>
 
     <build>
+        <resources>
+            <resource>
+                <directory>src/main/resources</directory>
+            </resource>
+            <resource>
+                <directory>${project.basedir}</directory>
+                <targetPath>META-INF</targetPath>
+                <filtering>false</filtering>
+                <includes>
+                    <include>LICENSE</include>
+                    <include>NOTICE</include>
+                </includes>
+            </resource>
+        </resources>
+
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
