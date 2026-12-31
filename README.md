@@ -44,7 +44,7 @@ Specific domain behavior must live in downstream projects that consume this libr
 
 ---
 
-## Current Status: `0.1.0-alpha.1`
+## Current Status: `0.1.0-SNAPSHOT`
 
 This release is preliminary. The API is expected to evolve before a stable `0.1.0` release.
 
@@ -90,10 +90,14 @@ Important note:
 ## Coordinates
 
 ```xml
-<groupId>com.cpz.sim.foundation</groupId>
+<groupId>io.github.cdpoloz</groupId>
 <artifactId>cpz-sim-foundation</artifactId>
-<version>0.1.0-alpha.1</version>
+<version>0.1.0-SNAPSHOT</version>
 ```
+
+`0.1.0-SNAPSHOT` is a work-in-progress version. It is not published to Maven Central, so it
+cannot be resolved from a remote repository. Build and install it locally, as described below,
+before any project can consume it.
 
 ---
 
@@ -119,9 +123,9 @@ After installing locally, add the dependency to the consuming project:
 
 ```xml
 <dependency>
-    <groupId>com.cpz.sim.foundation</groupId>
+    <groupId>io.github.cdpoloz</groupId>
     <artifactId>cpz-sim-foundation</artifactId>
-    <version>0.1.0-alpha.1</version>
+    <version>0.1.0-SNAPSHOT</version>
 </dependency>
 ```
 
