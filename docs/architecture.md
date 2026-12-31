@@ -63,7 +63,7 @@ The current engine uses manual registration order as its causal ordering rule.
 
 This means downstream projects can model simple causal chains by registering producer systems before consumer systems.
 
-That behavior is visible in the test suite and is part of the effective behavior of `0.1.0-alpha.1`.
+That behavior is visible in the test suite and is part of the effective behavior of `0.1.0-SNAPSHOT`.
 
 ## Reset Flow
 

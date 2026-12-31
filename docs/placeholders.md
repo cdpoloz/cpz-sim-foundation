@@ -2,7 +2,7 @@
 
 ## Current Repository Snapshot
 
-In the current `0.1.0-alpha.1` repository snapshot, the implemented code is limited to:
+In the current `0.1.0-SNAPSHOT` repository snapshot, the implemented code is limited to:
 
 - `com.cpz.sim.foundation.engine`
 - `com.cpz.sim.foundation.time`
@@ -32,7 +32,7 @@ If those names appear in planning notes, issue discussions, or future branches, 
 - placeholders for future work
 - non-functional surface until explicitly implemented and documented
 
-They should not be treated as stable contracts, production-ready features, or complete abstractions in `0.1.0-alpha.1`.
+They should not be treated as stable contracts, production-ready features, or complete abstractions in `0.1.0-SNAPSHOT`.
 
 ## Documentation Rule for Future Expansion
 
